@@ -1,0 +1,33 @@
+{
+  "name": "dsh-secret-guard",
+  "version": "0.2.0",
+  "description": "Hook-based secret guard for Claude Code and DeepSeek Harness agents: blocks secret file access and keeps secret-bearing tool output away from the model.",
+  "license": "MIT",
+  "author": "kocercan",
+  "bin": {
+    "secret-guard": "./secret-guard.js"
+  },
+  "files": [
+    "secret-guard.js",
+    "hooks.json",
+    "install.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "secret",
+    "security",
+    "hooks",
+    "claude-code",
+    "deepseek-harness",
+    "dsh",
+    "agent",
+    "dlp"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
